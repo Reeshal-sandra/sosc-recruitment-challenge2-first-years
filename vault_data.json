@@ -1,0 +1,38 @@
+{
+  "Python List Comprehensions": {
+    "content": "List comprehensions provide a concise way to create lists. Example: squares = [x**2 for x in range(10)]. They are faster than using loops and lambda functions for simple operations. Always prefer them when the logic is clear and readable.",
+    "created": "2025-01-10T09:30:00.000000",
+    "modified": "2025-01-15T14:20:00.000000",
+    "tags": ["python", "programming", "tips"]
+  },
+  "Project Deadline": {
+    "content": "SOSC Recruitment Round 2 ends on January 20th. Remember to submit: source code, sample data, and README with clear instructions. Focus on logic, code structure, and problem-solving approach.",
+    "created": "2025-01-08T10:00:00.000000",
+    "modified": "2025-01-12T16:45:00.000000",
+    "tags": ["work", "important", "deadline"]
+  },
+  "JSON Best Practices": {
+    "content": "Always use 2 or 4 spaces for indentation in JSON. Use meaningful key names. Avoid deeply nested structures. Consider using JSON Schema for validation. Remember that JSON doesn't support comments, so use clear documentation instead.",
+    "created": "2025-01-12T11:15:00.000000",
+    "modified": "2025-01-12T11:15:00.000000",
+    "tags": ["json", "data-format", "programming"]
+  },
+  "Meeting with Team Lead": {
+    "content": "Discussed the project requirements in detail. Team lead emphasized the importance of code clarity over complexity. The evaluation will focus on problem-solving approach and understanding of logic. Next meeting scheduled for January 18th.",
+    "created": "2025-01-14T14:00:00.000000",
+    "modified": "2025-01-14T14:30:00.000000",
+    "tags": ["meeting", "work", "feedback"]
+  },
+  "Error Handling Patterns": {
+    "content": "Always use try-except blocks for file operations. Validate user input before processing. Provide meaningful error messages to users. Use custom exceptions for different error types. Log errors for debugging purposes.",
+    "created": "2025-01-13T10:45:00.000000",
+    "modified": "2025-01-13T10:45:00.000000",
+    "tags": ["python", "programming", "best-practices"]
+  },
+  "Ideas for Improvements": {
+    "content": "1. Add encryption for sensitive notes. 2. Implement a backup system. 3. Add search filters by date. 4. Support markdown formatting. 5. Add note categories. 6. Implement a rating/priority system for notes.",
+    "created": "2025-01-11T15:20:00.000000",
+    "modified": "2025-01-15T09:00:00.000000",
+    "tags": ["improvement", "features", "ideas"]
+  }
+}
